@@ -1,0 +1,39 @@
+/*
+==============================
+   Profile Card
+==============================
+*/
+
+main {
+    display: flex;              /* ativa o flexbox */
+    justify-content: center;    /* centraliza horizontal */
+    align-items: center;        /* centraliza vertical */
+    height: 100vh;              /* ocupa a tela toda */
+    
+}
+
+.profile-card {
+    background: var(--color-chocolateCosmos);        /* fundo branco */
+    color: var(--color-white);
+    
+    padding: 2rem;                /* espaçamento interno */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* sombra leve */
+    text-align: center;           /* centraliza o texto */
+    
+    width: 90%;                   /* ocupa até 90% da tela menor */
+    max-width: 350px;             /* largura máxima */
+    height: 90%;
+    max-height: 500px;
+
+    margin-top: 200px;
+    margin-bottom: 150px;
+
+}
+
+.profile-img {
+    width: 200px;               /* tamanho da imagem */
+    height: 200px;
+    border-radius: 50%;         /* deixa a foto redonda */
+    object-fit: cover;          /* corta a foto sem distorcer */
+    margin-bottom: 1rem;
+}

@@ -1,0 +1,83 @@
+/*
+==============================
+    Página de Contato
+==============================
+*/
+.table-container {
+    font-family: 'Poppins', sans-serif;
+
+    background-color: #d9d9d9;
+    padding: 60px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 5px auto;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;/*coloca os elemntos da flex em colunas*/
+
+}
+
+.title-form {
+    color: rgb(0, 0, 0);
+    margin: 0px;
+    font-size: 150%;
+
+
+}
+
+table {
+    border-collapse: collapse;
+    width: 65vh;
+}
+
+td{
+    text-align: left;
+    padding: 3px;
+
+}
+
+.item {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;/*isso deixou tudo na mesma largur*/
+    margin-bottom: auto;
+}
+
+textarea {
+resize: none;
+
+}
+
+.item:hover,
+.item:focus,
+select:hover,
+select:focus {
+    background-color: #acacac;
+    outline: none;
+    transition: 0.5s;
+
+}
+
+select.item {
+    cursor: pointer;
+
+}
+
+textarea.item {
+    max-width: 500px;
+    max-height: 500px;
+
+    resize: none;
+}
+
+button.item {
+    background-color: #8f0101;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;/*definne para aparecer dedo apontando quando passar o cursor por cima*/
+
+}

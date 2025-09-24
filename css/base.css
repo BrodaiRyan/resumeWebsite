@@ -1,0 +1,163 @@
+/*
+==============================
+    Reset & Base
+==============================
+*/
+
+:root {
+    /* Paleta de cores */
+    --color-boodRed: #650304;
+    --color-fireEngine: #d71515;
+    --color-blackBean: #33080b;
+    --color-chocolateCosmos: #4c0507;
+    --color-brown: #1a0a0e;
+    --color-white: #ffffff;
+    --color-grey: #b4b4b4;
+
+
+    /* Tipografia */
+    --font-title: 'Roboto Serif', serif;
+    --font-family: 'Source Sans 3', sans-serif;
+    --font-size-base: 16px;
+    --line-height-base: 1.6;
+}
+
+* {
+    margin: 0;              /*Remove todas as margens padrão dos navegadores*/
+    padding: 0;             /*Remove os espaçamentos internos padrão*/
+    box-sizing: border-box; /*Faz com que a largura/altura de um elemento já inclua a borda e o padding*/
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 1rem;
+    font-size: 14px;
+  }
+}
+
+html, body {
+    height: 100%;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+
+    /* Fundo dividido em duas cores, inicio e fim de cada cor*/
+    background: linear-gradient(
+        to right, 
+        var(--color-blackBean) 0%, 
+        var(--color-blackBean) 45%, 
+        var(--color-grey) 45%,
+        var(--color-grey) 100%
+
+    );
+;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/*
+==============================
+   Header & Navigation
+============================== 
+*/
+
+/* Define o estilo do cabeçalho da página */
+header {
+    background-color: var(--color-blackBean); /* Define a cor de fundo do header usando uma variável CSS */
+    color: var(--color-white);          /* Define a cor do texto dentro do header */
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;                    /* centraliza verticalmente */
+    padding: 1rem 2rem;                     /* Espaçamento interno: 1rem em cima/baixo e 2rem nas laterais */
+    position: fixed;                        /* Mantém o header fixo no topo da tela mesmo ao rolar a página */
+    
+    top: 0;                                 /* Posiciona o header no topo da página */
+    left: 0;                                /* Alinha o header à esquerda */
+    width: 100%;                            /* Faz o header ocupar toda a largura da tela */
+    z-index: 1000;                          /* Garante que o header fique acima de outros elementos */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);/* Adiciona sombra suave para dar profundidade ao header */
+}
+
+/* Estiliza a lista de navegação dentro do header */
+header ul {
+    display: flex;              /* Organiza os itens da lista em linha (horizontal) */
+    justify-content: flex-end;  /* empurra os itens para a direita */
+    gap: 1rem;                  /* Espaço de 1rem entre cada item da lista */
+    list-style: none;           /* Remove os marcadores padrão da lista */
+}
+
+/* Estiliza apenas o nome do header */
+#myName {
+    font-family: var(--font-title);
+
+}
+
+/* Estiliza os links dentro da navegação */
+header a {
+    color: var(--color-white);   /* Define a cor do link */
+    text-decoration: none;      /* Remove o sublinhado padrão dos links */
+    font-weight: 600;           /* Define a espessura da fonte (semi-bold) */
+    transition: color 0.2s;     /* Adiciona transição suave de cor ao passar o mouse */
+}
+
+/* Define o efeito de hover nos links de navegação */
+nav a:hover {
+    color: var(--color-fireEngine);    /* Altera a cor do link ao passar o mouse */
+}
+
+
+/*
+==============================
+   Footer
+============================== 
+*/
+footer {
+    display: flex;
+    justify-content: space-between;
+
+    background-color: var(--color-blackBean);
+    color: var(--color-white);
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+
+section {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;     /* Direciona os itens emcoluna */
+    align-items: flex-start;    /* Alinha os itens na margem esquerda da flex */
+    
+}
+
+address {
+    display: flex;
+    justify-content: left;
+    gap: 3rem;
+
+}
+
+address ul{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 1rem;
+
+    list-style: none;
+    font-size: 2rem;
+
+}
+
+address a {
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color 0.2s;
+
+}
+
+/* Define o efeito de hover nos links de contato */
+address a:hover {
+    color: var(--color-fireEngine);    /* Altera a cor do link ao passar o mouse */
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/home.css">
+
+</head>
+
+<body>
+    <header>
+        <div>
+            <ul>
+                <li><i class="fa-solid fa-square" style="color: #d71515;"></i></li>
+                <li id="myName"><b>Ryan Brodai Rodrigues</b></li>
+                <li>/</li>
+                <li>Estudante de ADS</li>
+
+            </ul>
+
+
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutMe.html">Pessoal</a></li>
+                <li><a href="contact.html">Contato</a></li>
+
+            </ul>
+
+        </nav>
+        
+    </header>
+
+    <!--Sempre usar flex-box na div-->
+    <main>
+        <h3 class="title-form">Insira seus dados e envie sua pergunta</h3>
+
+        <!--Adicionar redirecionamento aqui em form-->
+        <form action="formProc.html" method="get">
+            <table>
+                <tr>
+                    <td><select name="form-assunto" class="item" required>
+                            <option value="" disabled selected>Escolha um assunto</option>
+                            <option value="contato">Contato</option>
+                            <option value="profissional">Proficional</option>
+
+                        </select></td>
+                </tr>
+
+                <tr>
+                    <td><input type="text" class="item" placeholder="Insira seu nome" required></td>
+                </tr>
+
+                <tr>
+                    <td><input type="email" class="item" placeholder="Email" required></td>
+                </tr>
+
+                <tr>
+                    <td><textarea name="Mensagem" rows="5" class="item" placeholder="Escreva sua mensagem" required></textarea></td>
+                </tr>
+
+                <tr>
+                        <td><button type="submit" class="item">Enviar</button></td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <section>
+            <p>Política de Cookies</p>
+            <p>Política de Privacidade</p>
+            <p>© 2025 por Ryan Brodai</p>
+
+        </section>
+
+        <address>
+            <p><b>Telefone</b><br><a href=""><i class="fa-brands fa-whatsapp"></i> (41) 992769791</a></p>
+
+            <p><b>Email</b><br><a href="">ryanbrodai200531@gmail.com</a></p>
+
+            <span>
+                <b>Redes Sociais</b><br>
+                <ul>
+                <li><a href=""><i class="fa-brands fa-github"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-linkedin"></i></a></li>
+
+                </ul>
+
+            </span>
+
+
+        </address>
+
+    </footer>
+
+</body>
+
+</html>
